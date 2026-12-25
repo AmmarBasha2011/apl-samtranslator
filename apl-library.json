@@ -1,0 +1,20 @@
+{
+  "name": "samtranslator",
+  "package": "aws-sam-translator",
+  "version": "1.0.0",
+  "title": "مكتبة samtranslator للغة APL",
+  "description": "مكتبة samtranslator للغة APL. كلمات عربية للغة APL تلف حزمة samtranslator.",
+  "entry": "samtranslator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-sam-translator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "samtranslator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-samtranslator"
+}
